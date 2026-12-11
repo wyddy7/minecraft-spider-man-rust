@@ -11,7 +11,7 @@ Not affiliated with Marvel, Sony Interactive Entertainment, Insomniac Games, Moj
 
 ## Play it
 
-You need the [Horizon launcher](https://github.com/horizon-rust/horizon) (0.2.31 or later) and a Microsoft account
+You need the [Horizon launcher](https://github.com/horizon-rust/horizon) (0.2.70 or later) and a Microsoft account
 that owns Minecraft: Java Edition.
 
 1. In the launcher open **Mods**, search **Spider-Man** and press **Install**. Until the registry lists it, use
